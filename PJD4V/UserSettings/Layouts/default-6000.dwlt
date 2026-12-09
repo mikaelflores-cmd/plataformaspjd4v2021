@@ -119,7 +119,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 30870
+  controlID: 88
   draggingID: 0
 --- !u!114 &6
 MonoBehaviour:
@@ -145,7 +145,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 30871
+  controlID: 89
   draggingID: 0
 --- !u!114 &7
 MonoBehaviour:
@@ -171,7 +171,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 30872
+  controlID: 80
   draggingID: 0
 --- !u!114 &8
 MonoBehaviour:
@@ -277,7 +277,7 @@ MonoBehaviour:
   m_MinSize: {x: 100, y: 112}
   m_MaxSize: {x: 8096, y: 16192}
   vertical: 1
-  controlID: 30882
+  controlID: 136
   draggingID: 0
 --- !u!114 &12
 MonoBehaviour:
@@ -352,8 +352,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Game\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 346
-    y: 24
+    x: 345
+    y: 79
     width: 1089
     height: 527
   m_SerializedDataModeController:
@@ -746,23 +746,19 @@ MonoBehaviour:
     m_DynamicPanelBehaviorModified: 0
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 374}
+      scrollPos: {x: 0, y: 0}
       m_SelectedIDs: []
       m_LastClickedID:
         m_rawData: 0
       m_ExpandedIDs:
-      - m_rawData: 568105589213670584
-      - m_rawData: 568105589213744184
-      - m_rawData: 568105589213748734
-      - m_rawData: 568105589213749732
-      - m_rawData: 568105589213750490
-      - m_rawData: 568105589213754720
-      - m_rawData: 568105589213754758
-      - m_rawData: 568105589213755148
-      - m_rawData: 568105589213755270
-      - m_rawData: 568105589213755914
+      - m_rawData: 568105589213740494
+      - m_rawData: 568105589213740530
+      - m_rawData: 568105589213740534
+      - m_rawData: 568105589213740586
+      - m_rawData: 568105589213742736
+      - m_rawData: 568105589213743160
       - m_rawData: 568105589213756042
-      - m_rawData: 568105584918828992
+      - m_rawData: 568105584918858992
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1386,9 +1382,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 161.42479, y: 9.694688, z: -0.51396793}
+    m_Target: {x: 61.135536, y: 67.09718, z: -0.74161386}
     speed: 2
-    m_Value: {x: 161.42479, y: 9.694688, z: -0.51396793}
+    m_Value: {x: 61.135536, y: 67.09718, z: -0.74161386}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1424,9 +1420,9 @@ MonoBehaviour:
       m_Size: {x: 1, y: 1}
     zGrid:
       m_Fade:
-        m_Target: 0
+        m_Target: 1
         speed: 2
-        m_Value: 0
+        m_Value: 1
       m_Color: {r: 0.5, g: 0.5, b: 0.5, a: 0.4}
       m_OffsetAlongAxis: {x: 0, y: 0, z: 0}
       m_Size: {x: 1, y: 1}
@@ -1439,9 +1435,9 @@ MonoBehaviour:
     speed: 2
     m_Value: {x: 0, y: 0, z: 0, w: 1}
   m_Size:
-    m_Target: 70.124725
+    m_Target: 102.65411
     speed: 2
-    m_Value: 70.124725
+    m_Value: 102.65411
   m_Ortho:
     m_Target: 1
     speed: 2
@@ -1528,7 +1524,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets
+    - Assets/Scenes
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1538,7 +1534,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets
+  - Assets/Scenes
   m_LastFoldersGridSize: -1
   m_LastProjectPath: C:\Users\20261170150062\Documents\GitHub\plataformaspjd4v2021\PJD4V
   m_LockTracker:
@@ -1547,12 +1543,12 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_rawData: 568105584918829784
+    - m_rawData: 568105584918830072
     m_LastClickedID:
-      m_rawData: 568105584918829784
+      m_rawData: 568105584918830072
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918829900
+    - m_rawData: 568105584918829778
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1586,7 +1582,7 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 568105584918829900
+    - m_rawData: 568105584918829778
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1615,10 +1611,10 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_rawData: 568105589213670584
+    - m_rawData: 568105589213740566
     m_LastClickedEntityId:
-      m_rawData: 568105589213670584
-    m_HadKeyboardFocusLastEvent: 0
+      m_rawData: 568105589213740566
+    m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
       m_UserAcceptedRename: 0
